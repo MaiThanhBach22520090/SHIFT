@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e242a860c0a85a14d8fb0ced546a0548
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Materials/JumpPadGlow.mat
+  uploadId: 728045

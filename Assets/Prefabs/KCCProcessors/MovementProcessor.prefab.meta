@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 9ab2d5ca742c89643aa9e87d9d0dd696
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Prefabs/KCCProcessors/MovementProcessor.prefab
+  uploadId: 728045

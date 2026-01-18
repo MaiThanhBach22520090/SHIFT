@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 15344be8e7b47944c9ed29839b8150e4
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Prefabs/Block.prefab
+  uploadId: 728045

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b7f032a4b8c9da14e8c7969e119ac84d
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Prefabs/Cage.prefab
+  uploadId: 728045

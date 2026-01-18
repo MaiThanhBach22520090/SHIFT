@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 64536d708b3bd4741a37dbfe0381a252
+timeCreated: 1673876790
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Photon/FusionMenu/Runtime/FusionMenuUIPopup.cs
+  uploadId: 728045

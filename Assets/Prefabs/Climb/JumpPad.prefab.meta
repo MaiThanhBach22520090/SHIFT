@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: ec723d5f4d02c3f418da6586603139c9
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Prefabs/JumpPad.prefab
+  uploadId: 728045

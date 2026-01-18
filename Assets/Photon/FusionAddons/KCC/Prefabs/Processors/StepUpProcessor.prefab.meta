@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 68c4081a63f1dfd469da9c95bea22158
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Photon/FusionAddons/KCC/Prefabs/Processors/StepUpProcessor.prefab
+  uploadId: 728045

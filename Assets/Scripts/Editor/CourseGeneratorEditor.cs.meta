@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 3758d6a072fda17478f2f57da6cccff7
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Scripts/Editor/CourseGeneratorEditor.cs
+  uploadId: 728045

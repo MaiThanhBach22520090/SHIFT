@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 04913f3ad4e4740438fcd49cc5e3cdc2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 5
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Scripts/CameraFollow.cs
+  uploadId: 728045

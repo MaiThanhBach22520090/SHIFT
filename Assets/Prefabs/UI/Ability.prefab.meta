@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2876d9d0b504c5d4196200f086f54a9e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Prefabs/UI/Ability.prefab
+  uploadId: 728045

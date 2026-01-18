@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ab1af711c9d56e842b18dad5dd289a78
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Photon/FusionMenu/Editor/Fusion.Menu.Editor.asmdef
+  uploadId: 728045

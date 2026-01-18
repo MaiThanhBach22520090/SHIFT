@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 08376cc36b86e9946a1caf7678852a5b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Materials/Player/Pupil.mat
+  uploadId: 728045

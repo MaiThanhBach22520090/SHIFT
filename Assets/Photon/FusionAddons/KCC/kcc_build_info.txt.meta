@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 76cf12a41ff051240abc8ddea07df423
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Photon/FusionAddons/KCC/kcc_build_info.txt
+  uploadId: 728045

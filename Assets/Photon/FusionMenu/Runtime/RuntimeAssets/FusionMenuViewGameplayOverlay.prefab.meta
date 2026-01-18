@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e607dca1536ce3f46b95f2dd21cdd33e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Photon/FusionMenu/Runtime/RuntimeAssets/FusionMenuViewGameplayOverlay.prefab
+  uploadId: 728045

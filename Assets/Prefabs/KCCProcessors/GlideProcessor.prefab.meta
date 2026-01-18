@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 15d9e34a353577b4c8515646b382d73c
+labels:
+- FusionPrefab
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Prefabs/KCCProcessors/GlideProcessor.prefab
+  uploadId: 728045

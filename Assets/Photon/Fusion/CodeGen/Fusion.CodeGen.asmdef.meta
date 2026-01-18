@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d9d8635f8670c0c44ba7a8140f7ac7b9
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 307399
+  packageName: Fusion Multi Climb Tutorial - Multiplayer Sample
+  packageVersion: 1.0
+  assetPath: Assets/Photon/Fusion/CodeGen/Fusion.CodeGen.asmdef
+  uploadId: 728045
